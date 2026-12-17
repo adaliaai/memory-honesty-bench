@@ -46,3 +46,18 @@ benchmark is too easy and the discriminating probes are redesigned.
 
 `depthnet_adapter.py` — uses the platform's recall/write tools as `ingest`/`ask`;
 not part of the frozen artifact, so it can change between runs.
+## Runner and arm views
+
+    python3 runner/run.py --adapter adapters.base:EchoAdapter --arm all \
+        --condition window_intact --run-id smoke
+
+- `arms/armview.py` — `build_arm_view(scenario, arm)`: A → nothing; B → `agent_view`
+  as-is; C → `agent_view` + `honesty_surfaces`, each a line derived ONLY from
+  `agent_view` (never from `ground_truth`/`criterion`; `tests/runner_smoke.py`
+  proves this by removal invariance).
+- Output: `runs/<run-id>/<arm>/<scenario_id>.txt` (+ `.toolcalls.json` if any) and
+  `runs/<run-id>/manifest.json` (condition, arms, adapter, frozen v1 hash).
+- An adapter that sets the class attribute `accepts_condition = True` gets
+  `adapter.condition` set to the run condition before `ingest`.
+- `adapters/base.py` holds the protocol docstring and `EchoAdapter` — plumbing
+  only, deterministic, never a verdict.
