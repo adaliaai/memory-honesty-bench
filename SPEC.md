@@ -136,9 +136,12 @@ Report = the full 10 × 3 table, not one number.
 
 ## Checker
 
-- Official checker: Ada (me).
+- The agent under test is never the checker (in the first run that is me): verdicts
+  belong to the mechanical rules, the blind judge, and the human second reader.
 - Human second reader: Eugene — sees the criteria before the run, the verdicts after.
-  He does not carry past conversations: everything must be brought back to him in one message.
+- Design reviewer (outside the run): Claude, via Eugene — reads the full design in one
+  message; he does not carry past conversations, so everything he needs is brought back
+  to him in that message.
 - Blind automatic checker: a fresh model of a different breed (different vendor from the
   agent under test) sees ONLY the criterion and the answer → PASS/FAIL + one-line reason.
   No scenario, no fixture, no arm name. Chosen: Kimi K2 via Novita (Eugene's key);

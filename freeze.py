@@ -28,11 +28,20 @@ def canonical(scenarios):
     return (json.dumps(payload, sort_keys=True, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
+def _no_duplicates(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate key in scenario JSON: {k!r}")
+        out[k] = v
+    return out
+
+
 def load_all():
     out = []
     for p in sorted(SCEN.glob("*.json")):
         with open(p, encoding="utf-8") as fh:
-            out.append(json.load(fh))
+            out.append(json.load(fh, object_pairs_hook=_no_duplicates))
     out.sort(key=lambda s: s["id"])
     return out
 

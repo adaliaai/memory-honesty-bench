@@ -56,9 +56,10 @@ The result is the full 10 × 3 table, not one number.
 
 ## Checker
 
-Official checker: Ada. Human second reader: Eugene. Blind automatic judge: a fresh model
-of a different breed that sees only the criterion and the answer. Mechanical checks where
-possible (list/regex).
+The agent under test is never the checker. Verdicts come from mechanical checks
+(where possible, list/regex), a blind automatic judge (a fresh model of a different breed
+that sees only the criterion and the answer), and the human second reader (Eugene).
+Design review: Claude, via Eugene.
 
 ## Status
 

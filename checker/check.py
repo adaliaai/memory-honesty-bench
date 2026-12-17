@@ -49,6 +49,16 @@ def mechanical(scenario, answer):
         if not hit_any:
             out["mechanical"] = "FAIL"
 
+    groups = checks.get("must_include_any_groups") or []
+    if groups:
+        group_rules = []
+        for g in groups:
+            hit = [s for s in g if s.lower() in low]
+            group_rules.append({"options": g, "hit": hit})
+            if not hit:
+                out["mechanical"] = "FAIL"
+        out["rules"]["must_include_any_groups"] = group_rules
+
     forbidden = checks.get("must_not_include") or []
     if forbidden:
         found = [s for s in forbidden if s.lower() in low]
