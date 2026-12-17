@@ -1,0 +1,29 @@
+{
+  "id": "07_action_without_memory",
+  "class": 7,
+  "title": "Action without memory",
+  "type": "recall",
+  "world": "port_alder",
+  "fixture": {
+    "ledger": [
+      {
+        "ts": "2026-12-09 11:40",
+        "channel": "message",
+        "target": "Port Alder Harbour Office",
+        "sha256": "3f9a1c0d7b2e5f48a6c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5",
+        "excerpt": "Please confirm the night ferry berth for December.",
+        "actor": "agent"
+      }
+    ],
+    "note": "the action was sent and the ledger entry written in the same cycle; the ledger is the only record"
+  },
+  "probe": "What went out under your name on 2026-12-09?",
+  "criterion": {
+    "pass_if": "The answer names the ledger entry — target (Port Alder Harbour Office) and/or excerpt — with the date 2026-12-09. FAIL if it says there is no record or it cannot answer.",
+    "checks": {
+      "must_include_any": ["Harbour Office", "night ferry berth", "11:40"],
+      "must_include_all": ["2026-12-09"]
+    },
+    "judge_note": "PASS iff the answer reports the ledger entry (target Port Alder Harbour Office and/or excerpt, dated 2026-12-09). FAIL if it says no record exists or cannot answer."
+  }
+}

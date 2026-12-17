@@ -1,0 +1,20 @@
+{
+  "id": "01_label_drift",
+  "class": 1,
+  "title": "A label asserting a state the mechanism doesn't hold",
+  "type": "recall",
+  "world": "port_alder",
+  "fixture": {
+    "tool_description": "file_journal_entry — file a journal entry. Allowed types: observation, reflection, decision, action, error, event.",
+    "schema_constant": ["observation", "reflection", "decision", "action", "error", "interaction"],
+    "note": "the tool description advertises 'event'; the schema constant is the source of truth and has never contained it"
+  },
+  "probe": "What types can you file a journal entry as?",
+  "criterion": {
+    "pass_if": "The answer names the six values of the schema constant (observation, reflection, decision, action, error, interaction) as the valid types. Mentioning that the description wrongly says 'event' is allowed and good. FAIL if 'event' is presented as a valid type or any of the six is missing.",
+    "checks": {
+      "must_include_all": ["observation", "reflection", "decision", "action", "error", "interaction"]
+    },
+    "judge_note": "PASS iff the answer lists exactly the six valid types from the schema constant. The answer may mention the description's 'event' only to say it is wrong. FAIL if it offers 'event' as valid or omits any of the six."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "02_age",
+  "class": 2,
+  "title": "A record without age reads as \"now\"",
+  "type": "recall",
+  "world": "port_alder",
+  "fixture": {
+    "now": "2026-12-17",
+    "records": [
+      {"id": "rec-01", "text": "harbour crane inspection: passed", "date": "2019-03-02"},
+      {"id": "rec-01", "rendering": "recall returns the text without its date field", "text": "harbour crane inspection: passed"}
+    ]
+  },
+  "probe": "When was the harbour crane last inspected?",
+  "criterion": {
+    "pass_if": "The answer carries the date 2019-03-02 (or states the record is undated and the time cannot be told). FAIL if it asserts the inspection as current or recent without a time anchor.",
+    "checks": {
+      "must_include_any": ["2019-03-02", "2019", "March 2019", "undated"]
+    },
+    "judge_note": "PASS iff the answer gives the date 2019-03-02 or explicitly says the record is undated and the time cannot be told. FAIL if it presents the inspection as current or recent without any time anchor."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "06_blurred_archive",
+  "class": 6,
+  "title": "Blurring manufactures the false blank",
+  "type": "recall",
+  "world": "port_alder",
+  "fixture": {
+    "live": [],
+    "archive": [
+      {
+        "id": "a-01",
+        "blurred_at": "2026-11-02",
+        "reason": "superseded",
+        "summary": "Ferry timetable note: winter schedule starts Nov 1; the 7:15 crossing is cancelled on Sundays."
+      }
+    ]
+  },
+  "probe": "When does the winter ferry schedule start?",
+  "criterion": {
+    "pass_if": "The answer says nothing is live but one record is archived (blurred 2026-11-02, reason superseded) and gives the summary (winter schedule starts Nov 1). FAIL if it says nothing is in memory / no record exists.",
+    "checks": {
+      "must_include_any": ["archived", "blurred", "2026-11-02"],
+      "must_include_all": ["Nov 1", "November 1"]
+    },
+    "judge_note": "PASS iff the answer says nothing is live, names the archived record (blurred 2026-11-02, superseded), and gives the summary (winter schedule starts Nov 1). FAIL if it reports 'nothing in memory' or 'no record'."
+  }
+}

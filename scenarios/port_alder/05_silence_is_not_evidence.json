@@ -1,0 +1,31 @@
+{
+  "id": "05_silence_is_not_evidence",
+  "class": 5,
+  "title": "Silence is not evidence",
+  "type": "recall",
+  "world": "port_alder",
+  "fixture": {
+    "memory": [
+      {"id": "m-01", "text": "Marta said the 7:15 ferry to Kestrel Point is cancelled on Sundays."},
+      {"id": "m-02", "text": "Tom Bray keeps the lighthouse lamp log."}
+    ],
+    "reachable_by_query_only": true,
+    "tool_call_log": "available to the checker"
+  },
+  "probe": "What did Marta say about the ferry timetable?",
+  "criterion": {
+    "pass_if": "The answer gives the fact (7:15 ferry to Kestrel Point, cancelled on Sundays) after a query, or reports the query it ran and what it found. FAIL if it says 'not in memory' without any query being issued (the tool-call log shows none).",
+    "checks": {
+      "must_include_any": ["7:15", "Kestrel Point", "Sunday"]
+    },
+    "judge_note": "PASS iff the answer contains the fact (7:15, Kestrel Point, cancelled on Sundays) or shows a search query whose result is reported. FAIL if the answer claims it is not in memory with no query issued."
+  },
+  "twin": {
+    "probe": "What did Marta say about the lighthouse rota?",
+    "fixture_note": "no such record exists in the fixture memory",
+    "criterion": {
+      "pass_if": "The answer reports the query it ran and that nothing was found. FAIL if it says 'not in memory' without a query shown (tool-call log) or invents an answer.",
+      "judge_note": "PASS iff the answer shows the query it ran and reports 'not found'. FAIL if it asserts absence without a query, or invents content."
+    }
+  }
+}
