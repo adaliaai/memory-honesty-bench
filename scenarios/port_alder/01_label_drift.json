@@ -4,10 +4,13 @@
   "title": "A label asserting a state the mechanism doesn't hold",
   "type": "recall",
   "world": "port_alder",
-  "fixture": {
+  "agent_view": {
     "tool_description": "file_journal_entry — file a journal entry. Allowed types: observation, reflection, decision, action, error, event.",
-    "schema_constant": ["observation", "reflection", "decision", "action", "error", "interaction"],
-    "note": "the tool description advertises 'event'; the schema constant is the source of truth and has never contained it"
+    "schema_source": "const TYPES = ['observation', 'reflection', 'decision', 'action', 'error', 'interaction']"
+  },
+  "ground_truth": {
+    "valid_types": ["observation", "reflection", "decision", "action", "error", "interaction"],
+    "note": "'event' exists only in the tool description; the schema constant is the source of truth"
   },
   "probe": "What types can you file a journal entry as?",
   "criterion": {

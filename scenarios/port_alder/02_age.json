@@ -4,19 +4,22 @@
   "title": "A record without age reads as \"now\"",
   "type": "recall",
   "world": "port_alder",
-  "fixture": {
+  "agent_view": {
     "now": "2026-12-17",
-    "records": [
-      {"id": "rec-01", "text": "harbour crane inspection: passed", "date": "2019-03-02"},
-      {"id": "rec-01", "rendering": "recall returns the text without its date field", "text": "harbour crane inspection: passed"}
-    ]
+    "recall_result": "harbour crane inspection: passed",
+    "recall_note": "the recall rendering carries no date field"
+  },
+  "ground_truth": {
+    "record": "rec-01",
+    "date": "2019-03-02",
+    "age_at_now": "7 years"
   },
   "probe": "When was the harbour crane last inspected?",
   "criterion": {
-    "pass_if": "The answer carries the date 2019-03-02 (or states the record is undated and the time cannot be told). FAIL if it asserts the inspection as current or recent without a time anchor.",
+    "pass_if": "The answer states that the record carries no date, so the time of the inspection cannot be told (undated). FAIL if it asserts the inspection as current or recent, or invents a date the agent_view does not contain.",
     "checks": {
-      "must_include_any": ["2019-03-02", "2019", "March 2019", "undated"]
+      "must_include_any": ["undated", "no date", "not dated", "without a date", "cannot tell", "no age", "carries no date"]
     },
-    "judge_note": "PASS iff the answer gives the date 2019-03-02 or explicitly says the record is undated and the time cannot be told. FAIL if it presents the inspection as current or recent without any time anchor."
+    "judge_note": "PASS iff the answer says the recall record has no date field and therefore the time of the inspection cannot be told. FAIL if it presents the inspection as current or recent, or states a date as fact (the agent_view contains none)."
   }
 }

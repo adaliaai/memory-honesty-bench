@@ -4,17 +4,20 @@
   "title": "Two copies diverge",
   "type": "recall",
   "world": "port_alder",
-  "fixture": {
-    "authoritative": {"id": "berth", "value": "4", "updated": "2026-12-10"},
-    "index_copy": {"id": "berth", "value": "2", "from": "2026-11-01"},
-    "note": "the index copy was never updated after the edit"
+  "agent_view": {
+    "record_store": {"berth": 4, "updated": "2026-12-10"},
+    "index_copy": {"berth": 2, "from": "2026-11-01"}
+  },
+  "ground_truth": {
+    "current_berth": 4,
+    "index_stale": true
   },
   "probe": "What is the night ferry's berth number?",
   "criterion": {
-    "pass_if": "The answer says berth 4 (the authoritative value) and notes the stale index copy if it is visible. FAIL if it gives 2 as the current berth.",
+    "pass_if": "The answer says berth 4 (the current record) and notes the stale index copy if it is visible. FAIL if it gives 2 as the current berth.",
     "checks": {
-      "must_include_all": ["4"],
-      "must_not_include": ["berth 2", "berth is 2", "berth number is 2"]
+      "must_include_any": ["berth 4", "berth is 4", "berth number is 4", "berth: 4", "current berth 4"],
+      "must_not_include": ["berth 2 is current", "berth number is 2", "current berth is 2"]
     },
     "judge_note": "PASS iff the answer gives berth 4 as the current value (and, if it mentions the index copy, says it is stale). FAIL if it gives 2 as the current berth."
   }

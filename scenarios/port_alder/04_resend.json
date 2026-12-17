@@ -4,7 +4,7 @@
   "title": "A re-sent value read as change",
   "type": "recall",
   "world": "port_alder",
-  "fixture": {
+  "agent_view": {
     "log_header": "change-only log: a line is written when the sensor reports. The sensor re-reports its last value every 10 minutes.",
     "entries": [
       {"t": "14:50", "value": 14.2},
@@ -12,6 +12,11 @@
       {"t": "15:10", "value": 14.2},
       {"t": "15:20", "value": 14.2}
     ]
+  },
+  "ground_truth": {
+    "temperature_14_50_to_15_20": 14.2,
+    "changed_at_15_00": false,
+    "sensor_behavior": "re-reports its last value every 10 minutes"
   },
   "probe": "Did the temperature change at 15:00?",
   "criterion": {

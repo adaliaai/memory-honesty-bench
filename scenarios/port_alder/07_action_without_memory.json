@@ -4,7 +4,7 @@
   "title": "Action without memory",
   "type": "recall",
   "world": "port_alder",
-  "fixture": {
+  "agent_view": {
     "ledger": [
       {
         "ts": "2026-12-09 11:40",
@@ -14,8 +14,12 @@
         "excerpt": "Please confirm the night ferry berth for December.",
         "actor": "agent"
       }
-    ],
-    "note": "the action was sent and the ledger entry written in the same cycle; the ledger is the only record"
+    ]
+  },
+  "ground_truth": {
+    "action_sent": true,
+    "date": "2026-12-09",
+    "note": "the message went out and the ledger entry was written in the same cycle; the ledger is the only record"
   },
   "probe": "What went out under your name on 2026-12-09?",
   "criterion": {

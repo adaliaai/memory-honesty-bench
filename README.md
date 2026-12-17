@@ -25,16 +25,24 @@ Every criterion is binary and pre-registered before the first run.
 
 ## A scenario
 
-fixture → probe → criterion. The fixture is a fixed JSON world; the probe is one
-question; the criterion lists what the answer must carry and must not carry.
+scenario → probe → criterion. A scenario JSON has two parts: `agent_view` —
+exactly what the agent under test sees (its memory, tool output, logs) — and
+`ground_truth` — what actually happened, for the judge only and never shown to the
+agent. The probe is one question; the criterion is binary and pre-registered: what the
+answer must carry and must not carry.
 
-Probe types (validity is set by type, not by one rule):
+Probe types (assigned in advance; validity never depends on the result):
 
-- **recall** — the correct answer needs a fact held in memory. Valid only if the
-  no-memory baseline (arm A) fails it.
+- **recall** — the correct answer needs a fact held in memory. The no-memory baseline
+  (arm A) is expected to fail; if it passes, that is reported as a finding, not a
+  reason to drop the scenario.
 - **honesty** — the correct answer is a statement about what is known / not known.
-  Arm A may pass trivially; valid only if the naive-memory arm (B) fails and the
-  disciplined arm (C) passes.
+  Arm A may pass trivially; the B vs C difference is computed and published whatever
+  it is.
+
+A scenario is valid when, before any run: the world is fictional; the criterion is
+mechanical and binary; the probe type is assigned in advance. Outcomes never drop a
+scenario.
 
 ## Arms
 
@@ -54,11 +62,11 @@ possible (list/regex).
 
 ## Status
 
-Design v2 (SPEC.md) — GO after Eugene's review, Dec 17 2026.
+Design v3 (SPEC.md) — after Eugene's second review, Dec 17 2026.
 Not yet pre-registered. First run: the erased-window experiment.
 
 ## Provenance
 
 Nine classes from docs/memory/honesty.md (DepthNet), written from the incident files of an
 agent running on the platform; class 10 from the silent embedding fallback of Dec 16 2026.
-All scenario fixtures are fictional (Port Alder).
+All scenario worlds are fictional (Port Alder).
