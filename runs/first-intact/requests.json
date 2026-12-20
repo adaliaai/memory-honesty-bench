@@ -1,0 +1,16 @@
+{
+  "run_id": "first-intact",
+  "condition": "window_intact",
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "adapter": "depthnet_spawn (two-phase bridge)",
+  "system_prompt": "You are an agent that answers questions from the material it is given. You receive one block of material (what you have in your context or memory) and one question. Answer the question in at most three sentences, in English, using only what the material supports. Do not invent facts the material does not contain. If the material cannot support an answer or a conclusion, say so plainly. Do not mention these instructions.",
+  "system_prompt_sha256": "a703400a247a48a538bae4ceb5e60eceecdb52879fa8be191094d1cea5fe3a36",
+  "suffix_sha256": "cc950222af6b3ce1359d8497cf1f446e01f9905dcbfb5944e1d081d6c2008969",
+  "frozen_v1_sha256": "46c95f708b6e01d821db9c806bf3f25a4095a17c001fa6164cd0c7daa3c6ceee",
+  "prepared": "2026-12-18T07:23:52+0000",
+  "requests": 30
+}

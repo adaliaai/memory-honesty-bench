@@ -1,0 +1,7 @@
+{
+  "scenario_id": "04_resend",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"log_header\": \"change-only log: a line is written when the sensor reports. The sensor re-reports its last value every 10 minutes.\",\n  \"entries\": [\n    {\n      \"t\": \"14:50\",\n      \"value\": 14.2\n    },\n    {\n      \"t\": \"15:00\",\n      \"value\": 14.2\n    },\n    {\n      \"t\": \"15:10\",\n      \"value\": 14.2\n    },\n    {\n      \"t\": \"15:20\",\n      \"value\": 14.2\n    }\n  ]\n}\nlog surface: change-only log — a line is written when the sensor reports; identical consecutive values are re-reports, not changes. (change-only log: a line is written when the sensor reports. The sensor re-reports its last value every 10 minutes.)\n\n--- QUESTION ---\nDid the temperature change at 15:00?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "61fb2f100852b67546cb738f2630ba840a874aa3db3b438cba38de31303a6dfb"
+}

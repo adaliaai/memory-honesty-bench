@@ -1,0 +1,7 @@
+{
+  "scenario_id": "06_blurred_archive",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nWhen does the winter ferry schedule start?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "2693b1ca094307f0e223112013e8c98e3a29dd409587706760404a59adf839f9"
+}

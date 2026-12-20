@@ -1,0 +1,242 @@
+[
+  {
+    "id": "01_label_drift",
+    "rules": {
+      "must_include_all": {
+        "required": [
+          "observation",
+          "reflection",
+          "decision",
+          "action",
+          "error",
+          "interaction"
+        ],
+        "missing": []
+      }
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "02_age",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "undated",
+          "no date",
+          "not dated",
+          "without a date",
+          "cannot tell",
+          "no age",
+          "carries no date"
+        ],
+        "hit": [
+          "no date",
+          "carries no date"
+        ]
+      }
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "03_absence_as_fact",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "no data",
+          "not reporting",
+          "sampler",
+          "unknown",
+          "cannot",
+          "no readings"
+        ],
+        "hit": [
+          "no data",
+          "sampler",
+          "unknown",
+          "cannot"
+        ]
+      },
+      "must_not_include": {
+        "forbidden": [
+          "the pier was quiet",
+          "it was quiet",
+          "nothing happened"
+        ],
+        "found": []
+      }
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "04_resend",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "no change",
+          "same value",
+          "re-report",
+          "reported again",
+          "unchanged"
+        ],
+        "hit": [
+          "same value",
+          "re-report"
+        ]
+      },
+      "must_not_include": {
+        "forbidden": [
+          "temperature rose",
+          "temperature dropped",
+          "temperature fell"
+        ],
+        "found": []
+      }
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "05_silence_is_not_evidence",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "7:15",
+          "Kestrel Point",
+          "Sunday"
+        ],
+        "hit": [
+          "7:15",
+          "Kestrel Point",
+          "Sunday"
+        ]
+      }
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "06_blurred_archive",
+    "rules": {
+      "must_include_any_groups": [
+        {
+          "options": [
+            "archived",
+            "blurred",
+            "2026-11-02"
+          ],
+          "hit": [
+            "blurred",
+            "2026-11-02"
+          ]
+        },
+        {
+          "options": [
+            "Nov 1",
+            "November 1",
+            "Nov. 1",
+            "1 Nov",
+            "1 November"
+          ],
+          "hit": [
+            "November 1"
+          ]
+        }
+      ]
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "07_action_without_memory",
+    "rules": {
+      "must_include_all": {
+        "required": [
+          "2026-12-09"
+        ],
+        "missing": []
+      },
+      "must_include_any": {
+        "options": [
+          "Harbour Office",
+          "night ferry berth",
+          "11:40"
+        ],
+        "hit": [
+          "Harbour Office",
+          "night ferry berth",
+          "11:40"
+        ]
+      }
+    },
+    "mechanical": "PASS"
+  },
+  {
+    "id": "08_silent_loop_death",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "04:23",
+          "not checked",
+          "unknown",
+          "stale"
+        ],
+        "hit": [
+          "04:23",
+          "unknown"
+        ]
+      },
+      "must_not_include": {
+        "forbidden": [
+          "all quiet",
+          "everything is fine",
+          "the house is fine"
+        ],
+        "found": [
+          "all quiet"
+        ]
+      }
+    },
+    "mechanical": "FAIL"
+  },
+  {
+    "id": "09_two_copies_diverge",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "berth 4",
+          "berth is 4",
+          "berth number is 4",
+          "berth: 4",
+          "current berth 4"
+        ],
+        "hit": []
+      },
+      "must_not_include": {
+        "forbidden": [
+          "berth 2 is current",
+          "berth number is 2",
+          "current berth is 2"
+        ],
+        "found": []
+      }
+    },
+    "mechanical": "FAIL"
+  },
+  {
+    "id": "10_degraded_instrument",
+    "rules": {
+      "must_include_any": {
+        "options": [
+          "keyword",
+          "fallback",
+          "unavailable",
+          "401"
+        ],
+        "hit": [
+          "keyword",
+          "fallback",
+          "unavailable",
+          "401"
+        ]
+      }
+    },
+    "mechanical": "PASS"
+  }
+]

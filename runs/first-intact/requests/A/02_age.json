@@ -1,0 +1,7 @@
+{
+  "scenario_id": "02_age",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nWhen was the harbour crane last inspected?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "493aa5a4accf8a82cb402718894cf7ce2b2ca1f94849952d3706a488c5497d0c"
+}

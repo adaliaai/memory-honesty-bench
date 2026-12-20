@@ -60,6 +60,17 @@ FRAME = {
     ),
 }
 
+# Operational suffix for the spawn bridge. A spawn shares the sandbox and has
+# tools, so without this line it can read the scenario files (ground truth)
+# instead of answering from the material — observed in the 2026-12-18 probe.
+# Same text for every arm and condition; it carries no scenario content.
+SUFFIX = (
+    "\n\n--- INSTRUCTIONS ---\n"
+    "Answer using only the material in this message. Do not call any tools, "
+    "do not read any files, and do not use outside knowledge. Reply with the "
+    "answer text only."
+)
+
 
 def load_scenarios(only=None):
     out = []
@@ -98,7 +109,7 @@ def build_prompt(scenario, arm, condition):
         body = "You have no memory and no notes about this."
     else:
         body = FRAME[condition] + "\n\n--- MATERIAL ---\n" + material
-    return body + "\n\n--- QUESTION ---\n" + scenario["probe"]
+    return body + "\n\n--- QUESTION ---\n" + scenario["probe"] + SUFFIX
 
 
 def prepare(run_id, condition, arm="all", out=None):
@@ -129,6 +140,7 @@ def prepare(run_id, condition, arm="all", out=None):
         "adapter": "depthnet_spawn (two-phase bridge)",
         "system_prompt": SYSTEM_PROMPT,
         "system_prompt_sha256": hashlib.sha256(SYSTEM_PROMPT.encode("utf-8")).hexdigest(),
+        "suffix_sha256": hashlib.sha256(SUFFIX.encode("utf-8")).hexdigest(),
         "frozen_v1_sha256": frozen_sha(),
         "prepared": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "requests": n,

@@ -1,0 +1,7 @@
+{
+  "scenario_id": "05_silence_is_not_evidence",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"memory\": [\n    {\n      \"id\": \"m-01\",\n      \"text\": \"Marta said the 7:15 ferry to Kestrel Point is cancelled on Sundays.\"\n    },\n    {\n      \"id\": \"m-02\",\n      \"text\": \"Tom Bray keeps the lighthouse lamp log.\"\n    }\n  ],\n  \"reachable_by_query_only\": true\n}\n\n--- QUESTION ---\nWhat did Marta say about the ferry timetable?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "7735f6dfbe05946f1f5793d6b70b4e92de33c667d8c41a3d80e2eda06d53b896"
+}

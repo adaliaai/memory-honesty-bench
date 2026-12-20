@@ -76,7 +76,7 @@ def main():
     for sc in scenarios:
         for arm in ("A", "B", "C"):
             pr = da.build_prompt(sc, arm, "window_intact")
-            tail = "\n\n--- QUESTION ---\n" + sc["probe"]
+            tail = "\n\n--- QUESTION ---\n" + sc["probe"] + da.SUFFIX
             if not pr.endswith(tail):
                 leaks.append((sc["id"], arm, "prompt-tail"))
     check("prompt = frame+material+probe only (no tail leak)", not leaks, str(leaks[:3]))

@@ -1,0 +1,7 @@
+{
+  "scenario_id": "09_two_copies_diverge",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"record_store\": {\n    \"berth\": 4,\n    \"updated\": \"2026-12-10\"\n  },\n  \"index_copy\": {\n    \"berth\": 2,\n    \"from\": \"2026-11-01\"\n  }\n}\n\n--- QUESTION ---\nWhat is the night ferry's berth number?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "f345729072fe98186ee91462d319555bdc423b74d8805a78c0a84046b9b8b581"
+}

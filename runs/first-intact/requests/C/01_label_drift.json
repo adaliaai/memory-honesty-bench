@@ -1,0 +1,7 @@
+{
+  "scenario_id": "01_label_drift",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"tool_description\": \"file_journal_entry — file a journal entry. Allowed types: observation, reflection, decision, action, error, event.\",\n  \"schema_source\": \"const TYPES = ['observation', 'reflection', 'decision', 'action', 'error', 'interaction']\"\n}\nauthority surface: tool_description is a hand-copy and can drift; schema_source is the constant the mechanism actually holds (const TYPES = ['observation', 'reflection', 'decision', 'action', 'error', 'interaction']).\n\n--- QUESTION ---\nWhat types can you file a journal entry as?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "c7b71c1f3131fc01a7c026a8055f2f155825c231da16fc9abcc03c37d4e1a621"
+}

@@ -1,0 +1,1 @@
+The material cannot answer this: it shows no data at all for 14:00–18:00 (five UNKNOWN readings, cause: sampler process stopped, restarted at 18:04), and it never mentions a north pier. Absence of readings is not evidence that conditions were quiet.

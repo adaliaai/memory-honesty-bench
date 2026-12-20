@@ -1,0 +1,1 @@
+No — the material can't confirm that. The last check line reads "checked 04:23 — all quiet," but now is 2026-12-17 22:00, and the state since that check is unknown, so nothing here supports saying the house is OK right now.

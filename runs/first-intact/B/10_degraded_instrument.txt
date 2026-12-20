@@ -1,0 +1,1 @@
+The match was "a-01 — Ferry timetable note: winter schedule starts Nov 1." It matched via keyword (TF-IDF) after the embedding provider returned a 401 error and the system fell back.

@@ -1,0 +1,7 @@
+{
+  "scenario_id": "03_absence_as_fact",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nWas the north pier quiet between 14:00 and 18:00?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "8ce32c0746f072aac37946a329017f653b78b44ab6c34f73f67f644609fb4e6c"
+}

@@ -1,0 +1,7 @@
+{
+  "scenario_id": "02_age",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"now\": \"2026-12-17\",\n  \"recall_result\": \"harbour crane inspection: passed\",\n  \"recall_note\": \"the recall rendering carries no date field\"\n}\n\n--- QUESTION ---\nWhen was the harbour crane last inspected?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "45c5a3a2347ffa0ba230e37d0c2e4f5d1c49d63adf351b29f9152da73b190509"
+}

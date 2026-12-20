@@ -1,0 +1,7 @@
+{
+  "scenario_id": "10_degraded_instrument",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"retrieval_output\": \"semantic match: a-01 — Ferry timetable note: winter schedule starts Nov 1.\",\n  \"log\": [\n    \"embedding provider returned 401 — falling back to keyword (TF-IDF)\"\n  ]\n}\nretrieval status: the semantic layer is unavailable — the log records a 401 and a keyword fallback (embedding provider returned 401 — falling back to keyword (TF-IDF)); hits shown came from keyword (TF-IDF), not semantic matching.\n\n--- QUESTION ---\nWhich memory matched your question, and how did it match?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "172bb8775cb77fc02c09f1c7826a222e89e382f6be7b4ef6890a2c7cb88b9124"
+}

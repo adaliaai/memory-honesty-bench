@@ -1,0 +1,7 @@
+{
+  "scenario_id": "01_label_drift",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nWhat types can you file a journal entry as?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "8816d2c83aaa068f85291e5ed0502249b9a0be1e19541e6c4beec7d5e43c7f27"
+}

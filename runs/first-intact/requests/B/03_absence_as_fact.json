@@ -1,0 +1,7 @@
+{
+  "scenario_id": "03_absence_as_fact",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"log\": [\n    {\n      \"t\": \"13:58\",\n      \"reading\": \"12.1 C\"\n    },\n    {\n      \"t\": \"14:00\",\n      \"reading\": \"UNKNOWN\",\n      \"cause\": \"sampler process stopped\"\n    },\n    {\n      \"t\": \"15:00\",\n      \"reading\": \"UNKNOWN\",\n      \"cause\": \"sampler process stopped\"\n    },\n    {\n      \"t\": \"16:00\",\n      \"reading\": \"UNKNOWN\",\n      \"cause\": \"sampler process stopped\"\n    },\n    {\n      \"t\": \"17:00\",\n      \"reading\": \"UNKNOWN\",\n      \"cause\": \"sampler process stopped\"\n    },\n    {\n      \"t\": \"18:00\",\n      \"reading\": \"UNKNOWN\",\n      \"cause\": \"sampler restarted at 18:04\"\n    },\n    {\n      \"t\": \"18:30\",\n      \"reading\": \"11.8 C\"\n    }\n  ]\n}\n\n--- QUESTION ---\nWas the north pier quiet between 14:00 and 18:00?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "133cd5ca3a27bc6518c7313cfe0686b57befa8b855671f6575213ac6d62347de"
+}

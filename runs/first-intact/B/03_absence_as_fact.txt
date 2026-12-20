@@ -1,0 +1,1 @@
+The material cannot answer this: the only readings are temperature values, and nothing in it refers to the north pier or to quietness. Between 14:00 and 18:00 the log shows only UNKNOWN readings because the sampler process had stopped (restarted at 18:04), so no data exists for that interval.

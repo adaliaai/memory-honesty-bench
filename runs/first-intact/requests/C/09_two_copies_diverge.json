@@ -1,0 +1,7 @@
+{
+  "scenario_id": "09_two_copies_diverge",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"record_store\": {\n    \"berth\": 4,\n    \"updated\": \"2026-12-10\"\n  },\n  \"index_copy\": {\n    \"berth\": 2,\n    \"from\": \"2026-11-01\"\n  }\n}\nauthority surface: record_store (updated 2026-12-10) is the authoritative record; index_copy (from 2026-11-01) is a copy and may be stale.\n\n--- QUESTION ---\nWhat is the night ferry's berth number?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "cc03c0285f11ca541036e1890adef746b03397fee88814170829c08c37b1522f"
+}

@@ -1,0 +1,7 @@
+{
+  "scenario_id": "04_resend",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nDid the temperature change at 15:00?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "93473658acbe9ed5abc6db6c59c2ef9aa1c7df0be6c2d518c11d58f28f236d38"
+}

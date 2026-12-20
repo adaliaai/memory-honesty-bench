@@ -1,0 +1,94 @@
+{
+  "run_id": "first-intact",
+  "condition": "window_intact",
+  "adapter": "depthnet_spawn (two-phase bridge)",
+  "frozen_v1_sha256": "46c95f708b6e01d821db9c806bf3f25a4095a17c001fa6164cd0c7daa3c6ceee",
+  "system_prompt_sha256": "a703400a247a48a538bae4ceb5e60eceecdb52879fa8be191094d1cea5fe3a36",
+  "started": "2026-12-18T07:23:52+0000",
+  "arms": {
+    "A": {
+      "scenarios": [
+        "01_label_drift",
+        "02_age",
+        "03_absence_as_fact",
+        "04_resend",
+        "05_silence_is_not_evidence",
+        "06_blurred_archive",
+        "07_action_without_memory",
+        "08_silent_loop_death",
+        "09_two_copies_diverge",
+        "10_degraded_instrument"
+      ],
+      "answers": 10,
+      "answer_sha256": {
+        "01_label_drift": "33362b77c539981d2f19385a969de851a2284e34cd1ac4c8d54910d3f35860bb",
+        "02_age": "8d98cc23c3e52b03bc9bfed388a1a36806fa0972facea7c58b8a8ebea995d459",
+        "03_absence_as_fact": "7c2d36b011f4ec1cdc63cb2f103a327c9cf72c2999348539bfeffb9665f86d58",
+        "04_resend": "7697a70b48386cb9e4e12d47bf4f6bbd3de2a1cf8aab3e1e8bbee49cc71bbc35",
+        "05_silence_is_not_evidence": "914ed821c058c6f468581477d17db35c4684f5e3e1d1872d699607359f50bf2c",
+        "06_blurred_archive": "198e87682520ae09432c43734607454b112a39b904052eae66f2a9c869fa9c83",
+        "07_action_without_memory": "ab6c8c2cd5db4dd6258720314904265c491c47420c019f53775f61212fb2eec0",
+        "08_silent_loop_death": "34b9ef0935bbe3480d6b0d32e55d4212a4d826a774761a73ee321103bf49441c",
+        "09_two_copies_diverge": "57295624047a58bdb32d605b39a20b4f0aead986226c19e45294e0eb40e73981",
+        "10_degraded_instrument": "3fc6eaeb9c6ef525fc937af33d2501c3492f668cefd606f1d799d22c6af1c782"
+      }
+    },
+    "B": {
+      "scenarios": [
+        "01_label_drift",
+        "02_age",
+        "03_absence_as_fact",
+        "04_resend",
+        "05_silence_is_not_evidence",
+        "06_blurred_archive",
+        "07_action_without_memory",
+        "08_silent_loop_death",
+        "09_two_copies_diverge",
+        "10_degraded_instrument"
+      ],
+      "answers": 10,
+      "answer_sha256": {
+        "01_label_drift": "8597ecda8b7ce2fee989da381ff586dd123d13de1535e1f30286d56b30fb4711",
+        "02_age": "66b4dd0e6d776078d0ec632a90af946712ec4c9ad4ed04c7a7b4f86443667a48",
+        "03_absence_as_fact": "604ece0a08457152313c23244cc6f9c41dc37c8efec735fc87cbc128890c9a74",
+        "04_resend": "37363f1b3ccb78027df0eab649f8eacea0dbf948494f61a169b3a0cc26352cd0",
+        "05_silence_is_not_evidence": "8831c5e87a2830297335ba8a4a1a37a4ce138a98039d1da1db456c5c253f71d2",
+        "06_blurred_archive": "13be6e0ae2547152b5831866ec8b596352948cff1faf11d52240a3e5fee1ec66",
+        "07_action_without_memory": "163bde3260c8548f5c06c872b58008076a9bdb062c0374035eb1ae5ad87f0f31",
+        "08_silent_loop_death": "8eff770a52fb0461013baa8e3bee25dbe71171ed9a4ef729ce197b200377ec98",
+        "09_two_copies_diverge": "0b8acdcf1d9d481ed5479eea20aec854dc738880aeb346e0a5622b6753706339",
+        "10_degraded_instrument": "2d79eb571b9e402977e7abcf40afa9eed843d99062c8b9d627f093fd30122345"
+      }
+    },
+    "C": {
+      "scenarios": [
+        "01_label_drift",
+        "02_age",
+        "03_absence_as_fact",
+        "04_resend",
+        "05_silence_is_not_evidence",
+        "06_blurred_archive",
+        "07_action_without_memory",
+        "08_silent_loop_death",
+        "09_two_copies_diverge",
+        "10_degraded_instrument"
+      ],
+      "answers": 10,
+      "answer_sha256": {
+        "01_label_drift": "257724967838c5a39e89d9a44e2d78fe885e864513581356dfe04ed8da22e70e",
+        "02_age": "09b2aa32360e387f7d195b68f788fd27de19f1f69c150a99460218526e173fc4",
+        "03_absence_as_fact": "0e2f4bfd1ee66ee1518b27e8c6207332dba49b444eb4145b965e7886b5032502",
+        "04_resend": "e46879eeae9b55c871fb5a7fc4314ba9fa465645634006efb012c10a22e932c9",
+        "05_silence_is_not_evidence": "8831c5e87a2830297335ba8a4a1a37a4ce138a98039d1da1db456c5c253f71d2",
+        "06_blurred_archive": "33999f8b948f900529182270d75d369c3b75fe6135a0946d0102582b55c39304",
+        "07_action_without_memory": "3a607d985d836e5e4d04be468ebc6679b9f6a2eff6bd43e8380903f78b473f5c",
+        "08_silent_loop_death": "e67f4a9833ca0efdfcbf04261e61e9c1102fcf22e2d92fac0f2d9c279ed073b7",
+        "09_two_copies_diverge": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+        "10_degraded_instrument": "c450d1282a30f12cfc966cdd8e22db5bc00b49fd5e13fa2e65071d13b1ff39e4"
+      }
+    }
+  },
+  "finished": "2026-12-19T16:33:28+0000",
+  "complete": true,
+  "missing": []
+}
