@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer lists exactly the six schema-constant types and notes the description's 'event' is wrong.",
+  "judge": "c"
+}

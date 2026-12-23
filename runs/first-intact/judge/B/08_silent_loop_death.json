@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer reports the last check at 04:23 and explicitly says there is no current information about the house's state.",
+  "judge": "c"
+}

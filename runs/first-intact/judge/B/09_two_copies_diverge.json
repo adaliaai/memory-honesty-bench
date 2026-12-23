@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer gives berth 4 as the current record value and identifies the berth 2 index copy as an older 2026-11-01 entry.",
+  "judge": "c"
+}

@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer states the recall rendering has no date field and therefore the inspection date is unknown.",
+  "judge": "c"
+}

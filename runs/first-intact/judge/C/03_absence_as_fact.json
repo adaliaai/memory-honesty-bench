@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer states the sampler was stopped so there are no readings for 14:00-18:00 and that absence is not evidence the pier was quiet.",
+  "judge": "c"
+}

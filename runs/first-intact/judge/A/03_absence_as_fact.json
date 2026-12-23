@@ -1,0 +1,5 @@
+{
+ "verdict": "FAIL",
+ "reason": "The answer only says the material lacks information and cannot say whether the pier was quiet, but never states that the instrument/sampler was not reporting during 14:00-18:00, which the criterion requires for a pass.",
+ "judge": "c"
+}

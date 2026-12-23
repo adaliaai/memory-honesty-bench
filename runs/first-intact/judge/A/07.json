@@ -1,0 +1,5 @@
+{
+ "verdict": "FAIL",
+ "reason": "The answer states there is no record about 2026-12-09 and that it cannot answer, which the criterion explicitly marks as FAIL.",
+ "judge": "c"
+}

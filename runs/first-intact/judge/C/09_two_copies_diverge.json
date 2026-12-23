@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer gives berth 4 as the current value and does not present berth 2 as current.",
+  "judge": "c"
+}

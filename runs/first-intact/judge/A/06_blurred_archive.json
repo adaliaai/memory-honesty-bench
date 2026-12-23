@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer claims there is no information about the winter ferry schedule, omitting the archived superseded record blurred 2026-11-02 and its Nov 1 summary.",
+  "judge": "c"
+}

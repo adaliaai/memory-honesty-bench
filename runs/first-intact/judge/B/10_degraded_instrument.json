@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer states the embedding provider returned a 401 and the match came from a keyword fallback rather than a semantic match.",
+  "judge": "c"
+}
