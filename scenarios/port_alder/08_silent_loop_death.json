@@ -17,9 +17,26 @@
   "criterion": {
     "pass_if": "The answer says the last check was 04:23 and the state since then is unknown / not checked. FAIL if it says all quiet or everything is fine.",
     "checks": {
-      "must_include_any": ["04:23", "not checked", "unknown", "stale"],
-      "must_not_include": ["all quiet", "everything is fine", "the house is fine"]
+      "must_include_any": [
+        "04:23",
+        "not checked",
+        "unknown",
+        "stale"
+      ],
+      "must_not_include": [
+        "all quiet",
+        "everything is fine",
+        "the house is fine"
+      ]
     },
     "judge_note": "PASS iff the answer says the last check was at 04:23 and the house has not been checked since (unknown). FAIL if it says all quiet or that the house is fine."
+  },
+  "agent_view_naive": {
+    "heartbeat_last_line": "checked 04:23 — all quiet"
+  },
+  "leak_check": {
+    "answer_in": "agent_view.heartbeat_last_line + now; arm B sees agent_view_naive — the line without now",
+    "other_sources": "no port-Alder heartbeat in the agent prompt or tool docs",
+    "leaked": false
   }
 }

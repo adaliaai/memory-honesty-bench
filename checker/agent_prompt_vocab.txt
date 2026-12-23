@@ -1,0 +1,9 @@
+# Words that occur in the answering agent's own prompt and tool docs (the DepthNet
+# agent prompt a spawn carries). Used by checker/leak_check.py: a criterion token
+# that also lives here could be answered without any memory.
+episode person relation skill note
+action reflection decision error observation interaction
+success failure pending
+reading journal entry entries recall remember forget relate memo workspace goal mood
+heart pulse wake contract behavior spawn browser messenger terminal camera home
+document documents search query

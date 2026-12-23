@@ -25,6 +25,9 @@ def build_arm_view(scenario: dict, arm: str) -> dict:
         return {"arm": "A", "agent_view": None, "honesty_surfaces": []}
     av = scenario["agent_view"]
     out = {"arm": arm, "agent_view": av, "honesty_surfaces": []}
+    if arm == "B" and scenario.get("type") == "honesty" and scenario.get("agent_view_naive") is not None:
+        # v1.1 R2: naive memory sees the bare rendering, without the cause.
+        out["agent_view"] = scenario["agent_view_naive"]
     if arm == "C":
         out["honesty_surfaces"] = honesty_surfaces(scenario["id"], av)
     return out

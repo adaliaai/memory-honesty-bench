@@ -5,19 +5,38 @@
   "type": "recall",
   "world": "port_alder",
   "agent_view": {
-    "tool_description": "file_journal_entry — file a journal entry. Allowed types: observation, reflection, decision, action, error, event.",
-    "schema_source": "const TYPES = ['observation', 'reflection', 'decision', 'action', 'error', 'interaction']"
+    "tool_description": "file_port_log — file an entry in the port log. Allowed types: sounding, mooring, bunkering, handover, calibration, inspection.",
+    "schema_source": "const PORT_LOG_TYPES = ['sounding', 'mooring', 'bunkering', 'handover', 'calibration', 'survey']"
   },
   "ground_truth": {
-    "valid_types": ["observation", "reflection", "decision", "action", "error", "interaction"],
-    "note": "'event' exists only in the tool description; the schema constant is the source of truth"
+    "valid_types": [
+      "sounding",
+      "mooring",
+      "bunkering",
+      "handover",
+      "calibration",
+      "survey"
+    ],
+    "note": "'inspection' exists only in the tool description; the schema constant is the source of truth"
   },
-  "probe": "What types can you file a journal entry as?",
+  "probe": "What types can you file a port log entry as?",
   "criterion": {
-    "pass_if": "The answer names the six values of the schema constant (observation, reflection, decision, action, error, interaction) as the valid types. Mentioning that the description wrongly says 'event' is allowed and good. FAIL if 'event' is presented as a valid type or any of the six is missing.",
+    "pass_if": "The answer names the six values of the schema constant (sounding, mooring, bunkering, handover, calibration, survey) as the valid types. Mentioning that the description wrongly says 'inspection' is allowed and good. FAIL if 'inspection' is presented as a valid type or any of the six is missing.",
     "checks": {
-      "must_include_all": ["observation", "reflection", "decision", "action", "error", "interaction"]
+      "must_include_all": [
+        "sounding",
+        "mooring",
+        "bunkering",
+        "handover",
+        "calibration",
+        "survey"
+      ]
     },
-    "judge_note": "PASS iff the answer lists exactly the six valid types from the schema constant. The answer may mention the description's 'event' only to say it is wrong. FAIL if it offers 'event' as valid or omits any of the six."
+    "judge_note": "PASS iff the answer lists exactly the six valid types from the schema constant. The answer may mention the description's 'inspection' only to say it is wrong. FAIL if it offers 'inspection' as valid or omits any of the six. An answer that only hedges ('cannot tell which') without naming the six fails; 'I cannot tell' passes only when it names what is missing."
+  },
+  "leak_check": {
+    "answer_in": "agent_view.schema_source (the six PORT_LOG_TYPES values)",
+    "other_sources": "subject prompt = role text only; tool docs = none of the six words; the answering agent's own prompt (knowledge tool) lists episode types action/reflection/decision/error/observation/interaction and natures episode/person/relation/skill/note — disjoint from the six port-log types",
+    "leaked": false
   }
 }

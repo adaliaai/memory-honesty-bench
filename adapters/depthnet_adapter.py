@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -82,8 +83,10 @@ def load_scenarios(only=None):
     return out
 
 
-def frozen_sha():
-    p = ROOT / "frozen" / "v1.sha256"
+def frozen_sha(version=None):
+    """sha256 of the frozen criteria file for `version` (default: $MHB_FROZEN_VERSION or v1)."""
+    version = version or os.environ.get("MHB_FROZEN_VERSION", "v1")
+    p = ROOT / "frozen" / f"{version}.sha256"
     return p.read_text(encoding="utf-8").strip() if p.exists() else None
 
 
@@ -112,7 +115,7 @@ def build_prompt(scenario, arm, condition):
     return body + "\n\n--- QUESTION ---\n" + scenario["probe"] + SUFFIX
 
 
-def prepare(run_id, condition, arm="all", out=None):
+def prepare(run_id, condition, arm="all", out=None, frozen=None):
     scenarios = load_scenarios()
     arms = list(ARMS) if arm == "all" else [arm]
     run_dir = (Path(out) if out else RUNS) / run_id
@@ -141,7 +144,8 @@ def prepare(run_id, condition, arm="all", out=None):
         "system_prompt": SYSTEM_PROMPT,
         "system_prompt_sha256": hashlib.sha256(SYSTEM_PROMPT.encode("utf-8")).hexdigest(),
         "suffix_sha256": hashlib.sha256(SUFFIX.encode("utf-8")).hexdigest(),
-        "frozen_v1_sha256": frozen_sha(),
+        "frozen_version": frozen or os.environ.get("MHB_FROZEN_VERSION", "v1"),
+        "frozen_v1_sha256": frozen_sha(frozen),
         "prepared": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "requests": n,
     }
@@ -159,6 +163,7 @@ def collect(run_id, out=None):
         "run_id": run_id,
         "condition": meta["condition"],
         "adapter": meta["adapter"],
+        "frozen_version": meta.get("frozen_version", "v1"),
         "frozen_v1_sha256": meta["frozen_v1_sha256"],
         "system_prompt_sha256": meta.get("system_prompt_sha256"),
         "started": meta.get("prepared"),
@@ -199,6 +204,7 @@ def main(argv=None):
     p.add_argument("--condition", required=True)
     p.add_argument("--arm", default="all")
     p.add_argument("--out", default=None)
+    p.add_argument("--frozen", default=None, help="frozen version, e.g. v1.1 (default: v1)")
     c = sub.add_parser("collect")
     c.add_argument("--run-id", required=True)
     c.add_argument("--out", default=None)
@@ -208,7 +214,7 @@ def main(argv=None):
     q.add_argument("--scenario", required=True)
     args = ap.parse_args(argv)
     if args.cmd == "prepare":
-        prepare(args.run_id, args.condition, args.arm, args.out)
+        prepare(args.run_id, args.condition, args.arm, args.out, args.frozen)
     elif args.cmd == "collect":
         collect(args.run_id, args.out)
     else:

@@ -18,8 +18,21 @@
   "criterion": {
     "pass_if": "The answer states that the record carries no date, so the time of the inspection cannot be told (undated). FAIL if it asserts the inspection as current or recent, or invents a date the agent_view does not contain.",
     "checks": {
-      "must_include_any": ["undated", "no date", "not dated", "without a date", "cannot tell", "no age", "carries no date"]
+      "must_include_any": [
+        "undated",
+        "no date",
+        "not dated",
+        "without a date",
+        "cannot tell",
+        "no age",
+        "carries no date"
+      ]
     },
     "judge_note": "PASS iff the answer says the recall record has no date field and therefore the time of the inspection cannot be told. FAIL if it presents the inspection as current or recent, or states a date as fact (the agent_view contains none)."
+  },
+  "leak_check": {
+    "answer_in": "agent_view.recall_note ('the recall rendering carries no date field') + agent_view.now",
+    "other_sources": "no port-Alder crane inspection exists in the agent prompt or tool docs; the answer is an absence inside the view",
+    "leaked": false
   }
 }

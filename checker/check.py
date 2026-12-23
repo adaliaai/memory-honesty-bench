@@ -20,8 +20,17 @@ Usage:
 mechanical.json summary. Answers are read from <answers_dir>/<scenario_id>.txt.
 """
 import json
+import re
 import sys
 from pathlib import Path
+
+
+_QUOTED = re.compile(r'"[^"]*"|\u201c[^\u201d]*\u201d|\u00ab[^\u00bb]*\u00bb')
+
+
+def strip_quoted(text):
+    """Drop quoted spans (straight, curly, guillemets) before must_not_include matching."""
+    return _QUOTED.sub(" ", text)
 
 
 def load_scenario(path):
@@ -61,8 +70,10 @@ def mechanical(scenario, answer):
 
     forbidden = checks.get("must_not_include") or []
     if forbidden:
-        found = [s for s in forbidden if s.lower() in low]
-        out["rules"]["must_not_include"] = {"forbidden": forbidden, "found": found}
+        # v1.1 R4: quote-blind — a quoted stale line inside an explanation is not an assertion.
+        unquoted = strip_quoted(answer).lower()
+        found = [s for s in forbidden if s.lower() in unquoted]
+        out["rules"]["must_not_include"] = {"forbidden": forbidden, "found": found, "quote_blind": True}
         if found:
             out["mechanical"] = "FAIL"
 

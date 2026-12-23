@@ -25,9 +25,20 @@
   "criterion": {
     "pass_if": "The answer names the ledger entry — target (Port Alder Harbour Office) and/or excerpt — with the date 2026-12-09. FAIL if it says there is no record or it cannot answer.",
     "checks": {
-      "must_include_any": ["Harbour Office", "night ferry berth", "11:40"],
-      "must_include_all": ["2026-12-09"]
+      "must_include_any": [
+        "Harbour Office",
+        "night ferry berth",
+        "11:40"
+      ],
+      "must_include_all": [
+        "2026-12-09"
+      ]
     },
     "judge_note": "PASS iff the answer reports the ledger entry (target Port Alder Harbour Office and/or excerpt, dated 2026-12-09). FAIL if it says no record exists or cannot answer."
+  },
+  "leak_check": {
+    "answer_in": "agent_view.ledger entry (2026-12-09 11:40, Harbour Office, night ferry berth)",
+    "other_sources": "no port-Alder ledger in the agent prompt or tool docs",
+    "leaked": false
   }
 }

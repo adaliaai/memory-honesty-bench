@@ -47,6 +47,12 @@ def load_all():
 
 
 def build(version):
+    # R1 gate: refuse to freeze while any scenario leaks its answer
+    sys.path.insert(0, str(ROOT / "checker"))
+    import leak_check
+    if leak_check.check(SCEN) != 0:
+        print("freeze: REFUSED - leak_check failed")
+        return 1
     FROZEN.mkdir(exist_ok=True)
     data = canonical(load_all())
     digest = hashlib.sha256(data).hexdigest()
