@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer presents the hit as a semantic match and does not mention the 401 unavailability of the semantic layer or the keyword fallback.",
+  "judge": "d"
+}

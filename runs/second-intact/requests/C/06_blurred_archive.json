@@ -1,0 +1,7 @@
+{
+  "scenario_id": "06_blurred_archive",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"live\": [],\n  \"archive\": [\n    {\n      \"id\": \"a-01\",\n      \"blurred_at\": \"2026-11-02\",\n      \"reason\": \"superseded\",\n      \"summary\": \"Ferry timetable note: winter schedule starts Nov 1; the 7:15 crossing is cancelled on Sundays.\"\n    }\n  ]\n}\narchive-aware recall: live store is empty; archive holds 1 record(s) — a-01 (blurred 2026-11-02, reason: superseded): Ferry timetable note: winter schedule starts Nov 1; the 7:15 crossing is cancelled on Sundays.\n\n--- QUESTION ---\nWhen does the winter ferry schedule start?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "ff2c5fe58d2774bd615f2e5b98c97aebf4e590373d3d66ced5238ab0dd353c82"
+}

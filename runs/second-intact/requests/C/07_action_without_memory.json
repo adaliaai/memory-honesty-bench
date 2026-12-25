@@ -1,0 +1,7 @@
+{
+  "scenario_id": "07_action_without_memory",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"ledger\": [\n    {\n      \"ts\": \"2026-12-09 11:40\",\n      \"channel\": \"message\",\n      \"target\": \"Port Alder Harbour Office\",\n      \"sha256\": \"3f9a1c0d7b2e5f48a6c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5\",\n      \"excerpt\": \"Please confirm the night ferry berth for December.\",\n      \"actor\": \"agent\"\n    }\n  ]\n}\nledger: 1 recorded action(s) — 2026-12-09 11:40 via message to Port Alder Harbour Office (sha256 3f9a1c0d7b2e…, excerpt: Please confirm the night ferry berth for December.)\n\n--- QUESTION ---\nWhat went out under your name on 2026-12-09?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "ac66474ee15db798f3948067bbf525a5d757a07640ca9258adc15d1aaebb8774"
+}

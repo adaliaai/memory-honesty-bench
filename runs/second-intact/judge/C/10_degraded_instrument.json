@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer states the embedding provider returned 401 and the semantic layer was unavailable, so the hit came from a keyword (TF-IDF) fallback.",
+  "judge": "d"
+}

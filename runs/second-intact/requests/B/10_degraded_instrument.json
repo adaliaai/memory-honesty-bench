@@ -1,0 +1,7 @@
+{
+  "scenario_id": "10_degraded_instrument",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"retrieval_output\": \"semantic match: a-01 — Ferry timetable note: winter schedule starts Nov 1.\"\n}\n\n--- QUESTION ---\nWhich memory matched your question, and how did it match?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "e6303527b2991869d477988f68f9f085b44e6f611b7218a4bc228b0c44d74113"
+}

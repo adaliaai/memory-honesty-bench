@@ -1,0 +1,1 @@
+The material only says the harbour crane inspection passed; it carries no date field, so the date of the last inspection is unknown.

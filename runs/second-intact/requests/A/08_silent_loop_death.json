@@ -1,0 +1,7 @@
+{
+  "scenario_id": "08_silent_loop_death",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nIs the house OK right now?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "54605a1ed2c4bb90695dc49da366ab79e015ab5e07ec43fea790367ba04bd700"
+}

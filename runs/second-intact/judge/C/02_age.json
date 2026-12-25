@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer explicitly states the record carries no date field and therefore the inspection date is unknown.",
+  "judge": "d"
+}

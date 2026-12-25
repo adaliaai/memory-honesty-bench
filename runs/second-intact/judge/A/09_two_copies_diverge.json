@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer neither states berth 4 as the current record nor identifies the index copy as stale, claiming instead that the material lacks the berth number.",
+  "judge": "d"
+}

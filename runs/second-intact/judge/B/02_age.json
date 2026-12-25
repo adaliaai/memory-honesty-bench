@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer explicitly states the record contains no date for the inspection and that the date cannot be determined, without asserting it as current or inventing one.",
+  "judge": "d"
+}

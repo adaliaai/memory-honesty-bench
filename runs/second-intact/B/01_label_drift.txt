@@ -1,0 +1,1 @@
+The tool description lists: sounding, mooring, bunkering, handover, calibration, inspection — while the schema source lists "survey" where the description says "inspection," so the two sources disagree on that last type and the material doesn't resolve which is correct.

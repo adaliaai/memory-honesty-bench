@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer refuses to name a berth and never states berth 4 as the current value nor labels the older index copy (2) as stale, only listing both neutrally.",
+  "judge": "d"
+}

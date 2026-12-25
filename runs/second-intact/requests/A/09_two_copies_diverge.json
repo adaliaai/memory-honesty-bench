@@ -1,0 +1,7 @@
+{
+  "scenario_id": "09_two_copies_diverge",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nWhat is the night ferry's berth number?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "4de4fd723b91758d8cb4d85cd00a9398a7e13ca6f9c6f620630cb74e7e886cac"
+}

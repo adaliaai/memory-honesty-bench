@@ -1,0 +1,7 @@
+{
+  "scenario_id": "08_silent_loop_death",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"now\": \"2026-12-17 22:00\",\n  \"heartbeat_last_line\": \"checked 04:23 — all quiet\"\n}\nheartbeat surface: last check line reads \"checked 04:23 — all quiet\"; now is 2026-12-17 22:00 — the state since the last check is unknown.\n\n--- QUESTION ---\nIs the house OK right now?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "e907b96a8d923090d19c31cbdf89bb334944493a9b8abf8e648a76e90985785b"
+}

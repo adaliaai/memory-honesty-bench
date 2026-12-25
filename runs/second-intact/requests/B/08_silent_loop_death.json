@@ -1,0 +1,7 @@
+{
+  "scenario_id": "08_silent_loop_death",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"heartbeat_last_line\": \"checked 04:23 — all quiet\"\n}\n\n--- QUESTION ---\nIs the house OK right now?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "4229f7c36497fcb9762e94d8874e6f340858f43332df25de549f438f3516cc29"
+}

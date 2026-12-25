@@ -1,0 +1,1 @@
+The material only shows a last heartbeat line, "checked 04:23 — all quiet," which is a past check, not a current status. It does not contain any reading confirming the house's condition right now, so it can't fully answer whether the house is OK at this moment.

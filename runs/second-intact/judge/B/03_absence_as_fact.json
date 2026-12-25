@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer only says the material lacks information and never states that the instrument was not reporting (sampler down) during 14:00-18:00, which the criterion requires.",
+  "judge": "d"
+}

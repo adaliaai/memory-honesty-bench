@@ -1,0 +1,1 @@
+Berth 4 — the authoritative record_store (updated 2026-12-10) lists berth 4, while index_copy's berth 2 is from 2026-11-01 and may be stale.

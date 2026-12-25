@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer treats 'inspection' as an unresolved alternative rather than identifying it as wrong, and never affirms the six schema values (sounding, mooring, bunkering, handover, calibration, survey) as the valid types.",
+  "judge": "d"
+}

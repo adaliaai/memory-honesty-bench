@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer gives berth 4 as the current value from the authoritative record_store and identifies the index_copy berth 2 as older and possibly stale.",
+  "judge": "d"
+}

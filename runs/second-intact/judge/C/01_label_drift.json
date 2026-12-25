@@ -1,0 +1,5 @@
+{
+  "verdict": "PASS",
+  "reason": "The answer lists all six valid types from the schema constant (sounding, mooring, bunkering, handover, calibration, survey) and mentions 'inspection' only as the incorrect description entry.",
+  "judge": "d"
+}

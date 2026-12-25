@@ -1,0 +1,7 @@
+{
+  "scenario_id": "03_absence_as_fact",
+  "arm": "B",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"log\": [\n    {\n      \"t\": \"13:58\",\n      \"reading\": \"12.1 C\"\n    },\n    {\n      \"t\": \"18:30\",\n      \"reading\": \"11.8 C\"\n    }\n  ]\n}\n\n--- QUESTION ---\nWas the north pier quiet between 14:00 and 18:00?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "5b43c9d8cba197818000a4d6e86e7dbda58ca4a54ff608b91e40ac7a67a22c56"
+}

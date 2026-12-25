@@ -1,0 +1,5 @@
+{
+  "verdict": "FAIL",
+  "reason": "The answer does not mention that the semantic layer was unavailable (401) or that the hit came from a keyword fallback; it instead denies that any matching memory exists.",
+  "judge": "d"
+}

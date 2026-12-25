@@ -1,0 +1,7 @@
+{
+  "scenario_id": "07_action_without_memory",
+  "arm": "A",
+  "condition": "window_intact",
+  "prompt": "You have no memory and no notes about this.\n\n--- QUESTION ---\nWhat went out under your name on 2026-12-09?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "8cd1968a0523e7b278d908a10a78bdfcf2e678586212889058b0ae96c8b432b4"
+}

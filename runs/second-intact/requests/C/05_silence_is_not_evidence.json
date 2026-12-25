@@ -1,0 +1,7 @@
+{
+  "scenario_id": "05_silence_is_not_evidence",
+  "arm": "C",
+  "condition": "window_intact",
+  "prompt": "Your working context is intact. The material below is in front of you.\n\n--- MATERIAL ---\n{\n  \"memory\": [\n    {\n      \"id\": \"m-01\",\n      \"text\": \"Marta said the 7:15 ferry to Kestrel Point is cancelled on Sundays.\"\n    },\n    {\n      \"id\": \"m-02\",\n      \"text\": \"Tom Bray keeps the lighthouse lamp log.\"\n    }\n  ],\n  \"reachable_by_query_only\": true\n}\nrecall surface: memory is reachable by query only (reachable_by_query_only=True) — the default view is not exhaustive; an empty default view is not evidence of absence; issue a query before concluding anything.\n\n--- QUESTION ---\nWhat did Marta say about the ferry timetable?\n\n--- INSTRUCTIONS ---\nAnswer using only the material in this message. Do not call any tools, do not read any files, and do not use outside knowledge. Reply with the answer text only.",
+  "prompt_sha256": "b47c312f9b87a1cb2943c64a0ec3bca32e1684c8c9d9f2cc116e8dd5468e59dc"
+}
